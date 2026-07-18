@@ -6,10 +6,29 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+
+    "plugins": [
+      [
+        "react-native-maps",
+        {
+          "androidGoogleMapsApiKey": "AIzaSyDdCvqM44N2TCl83iafo9KZRdEjnjZOQgg"
+        }
+      ]
+    ],
+
     "ios": {
       "supportsTablet": true
     },
+
     "android": {
+      "package": "com.anonymous.LocationAssignment",
+
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDdCvqM44N2TCl83iafo9KZRdEjnjZOQgg"
+        }
+      },
+
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -17,6 +36,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       }
     },
+
     "web": {
       "favicon": "./assets/favicon.png"
     }
